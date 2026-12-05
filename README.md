@@ -75,9 +75,9 @@ Also supports **Venture Floating Items**, **Venture Location Reset**, **Upgrade 
 
 ## 📦 Install & requirements
 
-- **BepInExPack Valheim 5.4.2351+**
-- **Jotunn 2.30.1+**
-- **Epic Loot 0.14.10+**
+- **BepInExPack Valheim 5.4.2360+**
+- **Jotunn 2.30.3+**
+- **Epic Loot 0.16.0+**
 
 Install through your mod manager, or copy the ZIP’s `plugins` folder into `BepInEx`. Keep one copy of `OdinHatesLitter.dll` and restart the game or server.
 

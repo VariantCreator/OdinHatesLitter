@@ -1,3 +1,7 @@
+# 1.6.2
+
+* Fixed shrine placement and cleanup on Valheim 1.0.32. Requires Jotunn 2.30.3 or newer.
+
 # 1.6.1
 
 * New Sea Offering model and matching icon.

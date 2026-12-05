@@ -1,11 +1,11 @@
 {
   "name": "OdinHatesLitter",
-  "version_number": "1.6.1",
+  "version_number": "1.6.2",
   "website_url": "https://github.com/VariantCreator/OdinHatesLitter",
   "description": "Cleanup trials, biome altars, raids and sea battles with Odin's wrath, personal rewards and synced admin settings.",
   "dependencies": [
-    "denikson-BepInExPack_Valheim-5.4.2351",
-    "ValheimModding-Jotunn-2.30.1",
-    "RandyKnapp-EpicLoot-0.14.10"
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "ValheimModding-Jotunn-2.30.3",
+    "RandyKnapp-EpicLoot-0.16.0"
   ]
 }
